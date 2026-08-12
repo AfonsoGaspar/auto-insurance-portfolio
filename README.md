@@ -88,7 +88,7 @@ For policyholders with multiple claims, individual claim amounts are aggregated 
 
 Premiums are generated using a base annual premium adjusted according to policyholder characteristics.
 
-Premium relativities are applied according to:
+Premium relations are applied according to:
 
 - Age
 - Region
@@ -106,40 +106,40 @@ This creates a simplified insurance pricing structure that can be compared with 
 
 Claim Frequency measures how frequently claims occur relative to exposure.
 
-$
+$$
 Frequency =
 \frac{\text{Number of Claims}}
 {\text{Exposure}}
-$
+$$
 
 ### Claim Severity
 
 Claim Severity represents the average cost per claim.
 
-$
+$$
 Severity =
 \frac{\text{Total Claim Cost}}
 {\text{Number of Claims}}
-$
+$$
 
 ### Loss Ratio
 
 The Loss Ratio compares claim costs with premium.
 
-$
+$$
 Loss\ Ratio =
 \frac{\text{Claim Costs}}
 {\text{Premium}}
-$
+$$
 
 For each portfolio segment, Loss Ratio is calculated as:
 
-$
+$$
 Loss\ Ratio_{segment}
 =
 \frac{\sum Claim\ Costs}
 {\sum Premium}
-$
+$$
 
 A Loss Ratio:
 
@@ -207,9 +207,9 @@ Loss Ratios are represented using bar charts for:
 
 A horizontal line at:
 
-$
+$$
 Loss\ Ratio = 1
-$
+$$
 
 represents the **100% break-even point**, making it easy to identify segments where claim costs exceed collected premiums.
 
