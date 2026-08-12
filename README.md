@@ -135,9 +135,9 @@ $$
 For each portfolio segment, Loss Ratio is calculated as:
 
 $$
-Loss\ Ratio_{segment}
+Loss\Ratio_{segment}
 =
-\frac{\sum Claim\ Costs}
+\frac{\sum Claim\Costs}
 {\sum Premium}
 $$
 
